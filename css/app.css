@@ -412,3 +412,15 @@ svg .pf-area{fill:#e2d6bb} svg .pf-line{fill:none;stroke:#6b5a3a;stroke-width:1.
   .paso-ley:empty{display:none}
   .paso-ley .lg-t{font-size:11.5px}
 }
+
+.hero-desc{margin:18px 0 0;font-size:14px;color:rgba(255,255,255,.85)}
+.hero-desc a{color:#fff;font-weight:700;text-underline-offset:3px}
+.descargas{margin-top:56px;text-align:left}
+.descargas h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#9aa59f;margin:0 0 14px;text-align:center}
+.desc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.desc{display:flex;flex-direction:column;gap:6px;padding:20px 22px;border:1.5px solid rgba(255,255,255,.22);border-radius:14px;color:#fff;text-decoration:none;transition:border-color .15s,transform .15s}
+.desc:hover{border-color:#fff;transform:translateY(-2px)}
+.desc-t{font-size:20px;font-weight:700}
+.desc-s{font-size:14px;color:#c7cfcb;line-height:1.4}
+.desc-f{font-size:13px;font-weight:700;color:#8fd3a8;margin-top:4px}
+@media (max-width:700px){.desc-grid{grid-template-columns:1fr}}

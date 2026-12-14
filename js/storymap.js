@@ -17,6 +17,7 @@
         <p class="hero-dek">Quién vive lejos del colectivo en Maipú, Mendoza, cómo cambia eso con el crecimiento urbano al 2051 y qué red de transporte lo reduce, considerando el relieve, el agua y el ordenamiento territorial.</p>
         <p class="hero-aut">L. De Angelis · C. Quiles · R. Sánchez</p>
         <div class="hero-acc"><a class="btn-hero" href="#cap-1" data-ir="0">Comenzar la historia ↓</a><a class="btn-hero ghost" href="#/visor">Abrir el visor GIS</a></div>
+        <p class="hero-desc">Entrega: <a href="descargas/carta_principal_maipu.pdf" target="_blank" rel="noopener">Carta principal (PDF A3)</a> · <a href="descargas/informe_final_maipu.pdf" target="_blank" rel="noopener">Informe técnico (PDF)</a></p>
       </div>
       <div class="hero-cifras">
         <div><b>${T('{{lejos_2022}}')}</b><span>personas lejos de una parada en 2022</span></div>
@@ -55,7 +56,11 @@
     const fin = `<footer class="sm-cierre">
       <div class="cierre-in"><p class="hero-k">Fin del recorrido</p><h2>Todas las capas, para explorarlas libremente</h2>
       <p>El visor GIS organiza las capas del proyecto en temas listos para explorar. También se pueden combinar libremente, cambiar su simbología, filtrar, consultar y medir.</p>
-      <div class="hero-acc"><a class="btn-hero" href="#/visor">Abrir el visor GIS</a><a class="btn-hero ghost" href="#/acerca">Fuentes y créditos</a></div></div>
+      <div class="hero-acc"><a class="btn-hero" href="#/visor">Abrir el visor GIS</a><a class="btn-hero ghost" href="#/acerca">Fuentes y créditos</a></div>
+      <div class="descargas"><h3>Documentos de la entrega</h3><div class="desc-grid">
+        <a class="desc" href="descargas/carta_principal_maipu.pdf" target="_blank" rel="noopener"><span class="desc-t">Carta principal</span><span class="desc-s">Propuesta de solución · A3 · escala 1:160.000</span><span class="desc-f">PDF · 3 MB ↓</span></a>
+        <a class="desc" href="descargas/informe_final_maipu.pdf" target="_blank" rel="noopener"><span class="desc-t">Informe técnico final</span><span class="desc-s">Problema, fuentes, método, resultados, alternativas y conclusiones · A4</span><span class="desc-f">PDF · 3 MB ↓</span></a>
+      </div></div></div>
       <div class="cierre-pie"><img src="img/logo_umaza.png" alt="" width="36" height="36"><span>Universidad Juan Agustín Maza · Ingeniería en Agrimensura · Cartografía Aplicada 2026 · Docentes: Ing. Agrim. L. Martínez e Ing. Agrim. É. Escudero</span></div>
     </footer>`;
     return `<div class="sm-progreso"><i id="smBarra"></i></div>

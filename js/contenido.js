@@ -176,7 +176,7 @@
     niveles: (el) => M4.barras(el, [['Paradas sobre recorridos actuales', 'acercados_A1'], ['Servicios con 16 o más salidas/día', 'A3_sal16'], ['Servicios con 6 a 15 salidas/día', 'A3_sal6_15'], ['Servicios con 4 o 5 salidas/día', 'A3_sal4_5']].map(([e, k]) => ({ etiqueta: e, valores: [M4.cifras[k]] })), [{ nombre: 'personas', color: C.green }], { titulo: 'Personas que se acercan con A3, según el servicio', izq: 210, fila: 22 })
   };
 
-  M4.ACERCA = `<h2>Acerca del proyecto</h2>
+  M4.ACERCA = `<h2>Acerca del proyecto</h2><p><b>Descargas:</b> <a href="descargas/carta_principal_maipu.pdf" target="_blank" rel="noopener">Carta principal (PDF A3)</a> · <a href="descargas/informe_final_maipu.pdf" target="_blank" rel="noopener">Informe técnico final (PDF)</a></p>
   <p class="lead">«Maipú a 400 metros» es el Trabajo Final de Cartografía Aplicada de la carrera de Ingeniería en Agrimensura de la Universidad Juan Agustín Maza (2026). Analiza la relación entre el crecimiento urbano, el transporte público, el relieve y el drenaje en el departamento de Maipú, Mendoza, y propone una red de colectivos para 2051.</p>
   <div class="acerca-grid">
   <section><h3>Autores</h3><p>Lucas De Angelis, Cristian Quiles y Rocío Sánchez.</p><h3>Docentes</h3><p>Ing. Agrim. Lautaro Martínez e Ing. Agrim. Érica Escudero.</p>
