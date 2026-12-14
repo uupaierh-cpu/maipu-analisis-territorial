@@ -4,6 +4,7 @@
   M4.PALETAS = {
     violetas: ['#efeaf7', '#c9bce6', '#9a82cf', '#6f4fb0', '#4a2a87', '#2e1660'],
     verdes: ['#e8f4ec', '#b9dcc8', '#7fbf9a', '#3f9a68', '#1f7a4d', '#0f5233'],
+    verdes_fuerte: ['#a8d9bb', '#7cc49b', '#4fa877', '#2b8a57', '#17683e', '#0b4a2a'],
     azules: ['#e6f0f8', '#b8d3ea', '#7fb0d8', '#4a88bf', '#2f6fa8', '#163f6b'],
     ocres: ['#fbf1de', '#f2d39a', '#e6b05c', '#c47a1d', '#94570f', '#5e3608'],
     tinta: ['#b9bfc2', '#8a9296', '#5a6266', '#2f3538', '#121618', '#000000'],

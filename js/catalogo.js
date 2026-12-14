@@ -52,7 +52,7 @@
       estilo: { modo: 'graduado', campo: 'probabilidad_pct', metodo: 'manual', cortes: [0, 25, 50, 75, 100], paleta: 'violetas', relleno: .85, ancho: 0 }, titulo: () => 'Escenario A 2051' },
     { id: 'escB', grupo: 'Crecimiento urbano', nombre: 'Escenario B 2051 (orientado por el PMOT)', geom: 'poligono', carga: () => M4.escenarioGeo('escB_2051_nuevo.json'), campos: [['probabilidad_pct', 'Probabilidad (%)', 'num'], ['fuera_uit_urbana', 'Fuera de la UIT Urbana', 'cat']],
       desc: 'La misma población ubicada dentro de la UIT Urbana y cerca de paradas. Mide compatibilidad aproximada con los lineamientos del plan, no su cumplimiento.', fuente: 'Etapa 7',
-      estilo: { modo: 'graduado', campo: 'probabilidad_pct', metodo: 'manual', cortes: [0, 25, 50, 75, 100], paleta: 'verdes', relleno: .85, ancho: 0 }, titulo: () => 'Escenario B 2051' },
+      estilo: { modo: 'graduado', campo: 'probabilidad_pct', metodo: 'manual', cortes: [0, 25, 50, 75, 100], paleta: 'verdes_fuerte', relleno: .9, ancho: 0 }, titulo: () => 'Escenario B 2051' },
 
     // ---------------- Transporte actual
     { id: 'red_actual', grupo: 'Colectivos hoy', nombre: 'Calles con colectivo', geom: 'linea', carga: json('red_actual.json'), campos: [['calle', 'Calle', 'txt'], ['lineas', 'Líneas', 'txt'], ['n_lineas', 'Cantidad de líneas', 'num'], ['salidas', 'Salidas por día hábil', 'num']],
