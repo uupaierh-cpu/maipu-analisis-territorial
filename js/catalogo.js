@@ -50,7 +50,7 @@
     { id: 'escA', grupo: 'Crecimiento urbano', nombre: 'Escenario A 2051 (tendencial)', geom: 'poligono', carga: () => M4.escenarioGeo('escA_2051_nuevo.json'), campos: [['probabilidad_pct', 'Probabilidad de urbanizarse (%)', 'num'], ['fuera_uit_urbana', 'Fuera de la UIT Urbana', 'cat']],
       desc: 'Probabilidad de que cada celda de 100 m se urbanice al 2051 si sigue la tendencia 2000-2020. No es una predicción.', fuente: 'Etapa 7 (modelo de localización)',
       estilo: { modo: 'graduado', campo: 'probabilidad_pct', metodo: 'manual', cortes: [0, 25, 50, 75, 100], paleta: 'violetas', relleno: .85, ancho: 0 }, titulo: () => 'Escenario A 2051' },
-    { id: 'escB', tecnica: true, grupo: 'Crecimiento urbano', nombre: 'Escenario B 2051 (orientado por el PMOT)', geom: 'poligono', carga: () => M4.escenarioGeo('escB_2051_nuevo.json'), campos: [['probabilidad_pct', 'Probabilidad (%)', 'num'], ['fuera_uit_urbana', 'Fuera de la UIT Urbana', 'cat']],
+    { id: 'escB', grupo: 'Crecimiento urbano', nombre: 'Escenario B 2051 (orientado por el PMOT)', geom: 'poligono', carga: () => M4.escenarioGeo('escB_2051_nuevo.json'), campos: [['probabilidad_pct', 'Probabilidad (%)', 'num'], ['fuera_uit_urbana', 'Fuera de la UIT Urbana', 'cat']],
       desc: 'La misma población ubicada dentro de la UIT Urbana y cerca de paradas. Mide compatibilidad aproximada con los lineamientos del plan, no su cumplimiento.', fuente: 'Etapa 7',
       estilo: { modo: 'graduado', campo: 'probabilidad_pct', metodo: 'manual', cortes: [0, 25, 50, 75, 100], paleta: 'verdes', relleno: .85, ancho: 0 }, titulo: () => 'Escenario B 2051' },
 

@@ -43,7 +43,8 @@
       pasos: [
         { texto: `<h3>Lo observado</h3><p>En ocre, la mancha urbana detectada por satélite (GHSL) en tres momentos. Los tonos más oscuros son lo más reciente.</p>`, capas: [...base, 'expansion'], leyenda: ['expansion'] },
         { texto: `<h3>La tendencia al 2051</h3><p>En violeta, dónde es probable que se urbanice si se sigue la tendencia (escenario A). Cuanto más intenso, más probable.</p>`, capas: [...base, 'escA', 'expansion'], leyenda: ['escA', 'expansion'] },
-        { texto: `<h3>El plan</h3><p>El contorno negro es la <b>UIT Urbana</b> del PMOT. Rodeo del Medio, Fray Luis Beltrán y San Roque están adentro. El conflicto es lo que se urbaniza <b>afuera</b>: en zona rural y en la franja entre la RP 50 y el río.</p>`, capas: [...base, 'uit_urbana', 'escA', 'expansion', 'franja'], leyenda: ['uit_urbana', 'franja', 'escA'] }
+        { texto: `<h3>El plan</h3><p>El contorno negro es la <b>UIT Urbana</b> del PMOT. Rodeo del Medio, Fray Luis Beltrán y San Roque están adentro. El conflicto es lo que se urbaniza <b>afuera</b>: en zona rural y en la franja entre la RP 50 y el río.</p>`, capas: [...base, 'uit_urbana', 'escA', 'expansion', 'franja'], leyenda: ['uit_urbana', 'franja', 'escA'] },
+        { texto: `<h3>Si se cumpliera el plan: escenario B</h3><p>En verde, el <b>escenario B</b>: la misma población de 2051, pero ubicada como pide el PMOT, toda <b>dentro de la UIT Urbana</b> y cerca de las paradas. Ocupa menos suelo y nada queda afuera. Con la red actual quedarían lejos de una parada unas <b>{{lejos_2051_B}}</b> personas, frente a <b>{{lejos_2051}}</b> en el escenario A.</p><p>No es una predicción: es la referencia de lo que el ordenamiento podría evitar. Lo observado desde 2021 se parece más al escenario A, y por eso el resto del trabajo usa el A.</p>`, capas: [...base, 'uit_urbana', 'escB'], leyenda: ['uit_urbana', 'escB'] }
       ],
       figuras: [{ g: 'fuera_uit', texto: `<p>Entre 2010 y 2020, cerca de una cuarta parte del suelo que se urbanizó quedó fuera de la UIT Urbana. Si la tendencia sigue, esa proporción sube en el escenario A.</p><p>El escenario B supone que el crecimiento respeta los lineamientos del plan y consume menos suelo: es la referencia de lo que el ordenamiento podría evitar.</p>` }],
       nota: `La UIT está digitalizada con un margen de ±150 m y no es una zonificación. El escenario B mide compatibilidad aproximada con los lineamientos del plan, no su cumplimiento.`,
@@ -138,7 +139,7 @@
       capas: [...base, 'red_actual', M4.PRESETS.actual], leyenda: ['celdas', 'red_actual'] },
     { id: 'crecimiento', titulo: 'Crecimiento urbano y PMOT', color: '#b06a12', vista: 'maipu', cap: 2,
       resumen: 'Mancha urbana observada, tendencia al 2051 y UIT Urbana.',
-      lectura: 'Ocre: mancha urbana observada por satélite (más oscuro, más reciente). Violeta: probabilidad de urbanizarse al 2051 si sigue la tendencia. Contorno negro: UIT Urbana del PMOT, donde el plan espera el crecimiento.',
+      lectura: 'Ocre: mancha urbana observada por satélite (más oscuro, más reciente). Violeta: probabilidad de urbanizarse al 2051 si sigue la tendencia. Contorno negro: UIT Urbana del PMOT, donde el plan espera el crecimiento. El escenario B (crecimiento según el plan) está en la pestaña Capas.',
       capas: [...base, 'uit_urbana', 'escA', 'expansion'], leyenda: ['uit_urbana', 'escA', 'expansion'] },
     { id: 'red', titulo: 'Colectivos hoy', color: '#2b302e', vista: 'maipu', cap: 3,
       resumen: 'Calles con servicio, salidas por día y paradas actuales.',
